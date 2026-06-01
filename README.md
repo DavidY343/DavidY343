@@ -73,11 +73,11 @@ Hi! I'm David, a passionate Computer Science Engineer and a student at 42 Madrid
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#15](https://github.com/DavidY343/Sprout/issues/15) in [DavidY343/Sprout](https://github.com/DavidY343/Sprout)
-2. ❗ Opened issue [#15](https://github.com/DavidY343/Sprout/issues/15) in [DavidY343/Sprout](https://github.com/DavidY343/Sprout)
-3. 🎉 Merged PR [#13](https://github.com/DavidY343/Sprout/pull/13) in [DavidY343/Sprout](https://github.com/DavidY343/Sprout)
-4. 💪 Opened PR [#13](https://github.com/DavidY343/Sprout/pull/13) in [DavidY343/Sprout](https://github.com/DavidY343/Sprout)
-5. 🎉 Merged PR [#12](https://github.com/DavidY343/Sprout/pull/12) in [DavidY343/Sprout](https://github.com/DavidY343/Sprout)
+1. 🎉 Merged PR [#13](https://github.com/DavidY343/FT_TRANSCENDANCE/pull/13) in [DavidY343/FT_TRANSCENDANCE](https://github.com/DavidY343/FT_TRANSCENDANCE)
+2. 💪 Opened PR [#13](https://github.com/DavidY343/FT_TRANSCENDANCE/pull/13) in [DavidY343/FT_TRANSCENDANCE](https://github.com/DavidY343/FT_TRANSCENDANCE)
+3. ❗ Opened issue [#16](https://github.com/DavidY343/Sprout/issues/16) in [DavidY343/Sprout](https://github.com/DavidY343/Sprout)
+4. 🔒 Closed issue [#8](https://github.com/DavidY343/Sprout/issues/8) in [DavidY343/Sprout](https://github.com/DavidY343/Sprout)
+5. 🗣 Commented on [#8](https://github.com/DavidY343/Sprout/issues/8#issuecomment-4591882273) in [DavidY343/Sprout](https://github.com/DavidY343/Sprout)
 <!--END_SECTION:activity-->
 ---
 ### Connect with me
